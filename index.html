@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anchal Garg | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 40px 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(90deg, #2563eb, #9333ea);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+        }
+
+        /* SECTION COMMON */
+        .section {
+            padding: 35px 30px;
+        }
+
+        .section-title {
+            font-size: 26px;
+            color: #4f46e5;
+            margin-bottom: 20px;
+        }
+
+        /* ABOUT CARD */
+        .about-card {
+            background: linear-gradient(135deg, #e0e7ff, #f5d0fe);
+            padding: 25px;
+            border-radius: 15px;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* EDUCATION GRID */
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .edu-card {
+            padding: 25px;
+            border-radius: 15px;
+            color: white;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .card1 {
+            background: linear-gradient(135deg, #06b6d4, #2563eb);
+        }
+
+        .card2 {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+        }
+
+        .card3 {
+            background: linear-gradient(135deg, #f97316, #ef4444);
+        }
+
+        /* SCORES */
+        .score-section {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        .score-box {
+            width: 220px;
+            background: linear-gradient(135deg, #fde68a, #f59e0b);
+            padding: 25px;
+            border-radius: 16px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #1f2937;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .score-box span {
+            font-size: 16px;
+            display: block;
+            margin-top: 8px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #f3f4f6;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>Anchal Garg</h1>
+            <p>First Year B.Tech Student | KIET Deemed to be University</p>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card">
+                Hello! My name is <strong>Anchal Garg</strong>. I am a first year
+                <strong>B.Tech student</strong> at <strong>KIET Deemed to be University</strong>.
+                I am enthusiastic about learning programming, problem solving,
+                and building a strong foundation in computer science.
+            </div>
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+
+            <div class="edu-grid">
+                <div class="edu-card card1">
+                    B.Tech<br>
+                    First Year<br>
+                    KIET Deemed to be University
+                </div>
+
+                <div class="edu-card card2">
+                    Schooling<br>
+                    Rishabh Academy School
+                </div>
+
+                <div class="edu-card card3">
+                    Academic Excellence<br>
+                    Consistent Performer
+                </div>
+            </div>
+        </div>
+
+        <!-- SCORES -->
+        <div class="section">
+            <h2 class="section-title">Academic Scores</h2>
+
+            <div class="score-section">
+                <div class="score-box">
+                    93%
+                    <span>Class 10th</span>
+                </div>
+
+                <div class="score-box">
+                    95%
+                    <span>Class 12th</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            © 2026 Anchal Garg | Student Portfolio
+        </div>
+
+    </div>
+
+</body>
+</html>
